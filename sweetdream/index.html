@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dream — Doceria Artesanal</title>
+    <meta name="description" content="Doces, bolos e bombons artesanais feitos para momentos inesquecíveis.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header id="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo-link">
+                <img src="images/std.png" alt="Logo Sweet Dream" class="logo">
+            </a>
+
+            <button class="btn btn-mobile" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul id="nav-links">
+                <li><a href="#home" class="nav-link" data-section="home">Home</a></li>
+                <li><a href="#em-alta" class="nav-link" data-section="em-alta">Em alta</a></li>
+                <li><a href="#novidades" class="nav-link" data-section="novidades">Novidades</a></li>
+                <li><a href="#sobre" class="nav-link" data-section="sobre">Sobre nós</a></li>
+            </ul>
+
+            <a href="tel:+5511999999999" class="btn btn-default">Contatar</a>
+        </nav>
+    </header>
+
+    <a href="https://wa.me/5511999999999" class="whatsapp" aria-label="Falar no WhatsApp" target="_blank"
+        rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <main>
+
+        <section id="home">
+            <div class="crumb crumb-1"></div>
+            <div class="crumb crumb-2"></div>
+            <div class="crumb crumb-3"></div>
+
+            <img src="images/cookies.png" alt="Sweet Cookies" class="home-image reveal">
+
+            <div class="home-content reveal">
+                <span class="eyebrow">Doceria artesanal</span>
+                <h1 class="home-title">
+                    Cada mordida, uma
+                    <span>experiência única.</span>
+                </h1>
+
+                <p class="home-description">
+                    Descubra o sabor irresistível dos nossos doces,
+                    feitos para momentos inesquecíveis.
+                </p>
+
+                <div class="home-actions">
+                    <a href="#novidades" class="btn btn-default">Conhecer</a>
+                    <a href="#sobre" class="btn btn-outlined">Sobre nós</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="icing-divider"><img
+                src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill='%23F4F1EC' d='M0,32 C120,80 240,0 360,24 C480,48 600,72 720,40 C840,8 960,0 1080,28 C1200,56 1320,72 1440,32 L1440,0 L0,0 Z'/%3E%3C/svg%3E"
+                alt="" class="icing-img"></div>
+
+        <section class="produtos" id="em-alta">
+            <div class="section-heading reveal">
+                <span class="eyebrow">Os favoritos da casa</span>
+                <h2>Em alta</h2>
+            </div>
+
+            <div class="cards-row">
+                <div class="card reveal">
+                    <img src="images/produto1.jpg" alt="Pavê de Oreo no pote">
+                    <h3>Pavê de Oreo no pote</h3>
+                    <p>Sobremesa montada em copinhos transparentes com camadas alternadas de creme branco e biscoito
+                        Oreo triturado.</p>
+                    <span class="preco">R$ 10,00</span>
+                </div>
+
+                <div class="card reveal">
+                    <img src="images/produto2.jpg" alt="Bombom fino gourmet">
+                    <h3>Bombom fino gourmet</h3>
+                    <p>Bombons cobertos com chocolate ao leite, com acabamento elegante, recheados com ganache, doce de
+                        leite e creme de castanhas.</p>
+                    <span class="preco">R$ 6,00</span>
+                </div>
+
+                <div class="card reveal">
+                    <img src="images/produto3.jpg" alt="Barra recheada gourmet">
+                    <h3>Barra recheada gourmet</h3>
+                    <p>Barra grossa de chocolate com casca firme, com recheios variados no interior, como brownie,
+                        caramelo, red velvet e pasta de amendoim.</p>
+                    <span class="preco">R$ 8,00</span>
+                </div>
+
+                <div class="card reveal">
+                    <img src="images/produto4.jpg" alt="Trufas de Red Velvet">
+                    <h3>Trufas de Red Velvet</h3>
+                    <p>Docinhos redondos com interior de massa vermelha estilo bolo Red Velvet, cobertos com chocolate
+                        branco e decorados com fios de chocolate.</p>
+                    <span class="preco">R$ 24,00</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="icing-divider flip"><img
+                src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' d='M0,32 C120,80 240,0 360,24 C480,48 600,72 720,40 C840,8 960,0 1080,28 C1200,56 1320,72 1440,32 L1440,0 L0,0 Z'/%3E%3C/svg%3E"
+                alt="" class="icing-img"></div>
+
+        <section class="produto2" id="novidades">
+            <div class="section-heading reveal">
+                <span class="eyebrow">Acabaram de chegar</span>
+                <h2>Novidades</h2>
+            </div>
+
+            <div class="cards-row">
+                <div class="card2 reveal">
+                    <img src="images/bol1.jpg" alt="Bolo Floral de Morango" loading="lazy">
+                    <h3>Bolo Floral de Morango</h3>
+                    <p>Delicado e encantador, coberto com buttercream suave e decorado com mini morangos artesanais e
+                        flores. Perfeito para aniversários e chás da tarde.</p>
+                    <span class="preco">R$ 120,00</span>
+                </div>
+
+                <div class="card2 reveal">
+                    <img src="images/bol2.jpg" alt="Bolo naked de morango com creme" loading="lazy">
+                    <h3>Bolo Naked de Morango com Creme</h3>
+                    <p>Leve, divertido e irresistível! Um bolo fofinho recheado com creme aveludado e morangos frescos,
+                        com visual mais rústico e charmoso.</p>
+                    <span class="preco">R$ 95,00</span>
+                </div>
+
+                <div class="card2 reveal">
+                    <img src="images/bol3.jpg" alt="Bolo de chocolate intenso com cerejas"
+                        loading="lazy">
+                    <h3>Bolo Chocolate Intenso com Cerejas</h3>
+                    <p>Coberto com placas de chocolate meio amargo e finalizado com chantilly e cerejas frescas.
+                        Sofisticado e marcante para ocasiões especiais.</p>
+                    <span class="preco">R$ 130,00</span>
+                </div>
+
+                <div class="card2 reveal">
+                    <img src="images/bol4.jpg" alt="Bolo elegance red velvet artístico" loading="lazy">
+                    <h3>Bolo Elegance Red Velvet</h3>
+                    <p>Massa red velvet com recheio de cream cheese e geleia de morango fresco. Contraste entre doce e
+                        levemente ácido, marcante e delicado.</p>
+                    <span class="preco">R$ 150,00</span>
+                </div>
+
+                <div class="card2 reveal">
+                    <img src="images/bol5.jpg" alt="Bolo gourmet de chocolate com amendoim"
+                        loading="lazy">
+                    <h3>Bolo Gourmet Chocolate e Amendoim</h3>
+                    <p>Cobertura cremosa de chocolate com efeito drip, decorado com pedaços de chocolate e amendoim
+                        crocante. Intenso e cremoso.</p>
+                    <span class="preco">R$ 140,00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="section-heading reveal">
+                <h2 class="benefits-title">Por que escolher a Sweet Dream?</h2>
+            </div>
+
+            <div class="benefits-container">
+                <div class="benefit reveal">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                    <h3>Ingredientes selecionados</h3>
+                    <p>Utilizamos ingredientes frescos e de alta qualidade em todas as receitas.</p>
+                </div>
+
+                <div class="benefit reveal">
+                    <i class="fa-solid fa-heart"></i>
+                    <h3>Produção artesanal</h3>
+                    <p>Cada doce é preparado manualmente com cuidado e atenção aos detalhes.</p>
+                </div>
+
+                <div class="benefit reveal">
+                    <i class="fa-solid fa-star"></i>
+                    <h3>Sabor inesquecível</h3>
+                    <p>Receitas criadas para transformar momentos simples em experiências únicas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="sobre">
+            <div class="about-container">
+                <div class="about-image reveal">
+                    <img src="images/sweet.png" alt="Doceria Sweet Dream">
+                </div>
+
+                <div class="about-text reveal">
+                    <span class="eyebrow">Quem somos</span>
+                    <h2>Sobre a Sweet Dream</h2>
+
+                    <p>
+                        A Sweet Dream nasceu com o propósito de transformar momentos simples
+                        em experiências doces e inesquecíveis. Cada receita é preparada com
+                        ingredientes selecionados e um toque artesanal que torna cada criação
+                        única.
+                    </p>
+
+                    <p>
+                        Nossa confeitaria une sabor, criatividade e dedicação para criar doces
+                        que encantam tanto pelo sabor quanto pela apresentação.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>+500</h3>
+                            <p>Clientes satisfeitos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>+30</h3>
+                            <p>Sabores criados</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5★</h3>
+                            <p>Avaliação média</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <img src="images/std.png" alt="Logo Sweet Dream" class="footer-logo">
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#em-alta">Em alta</a></li>
+                <li><a href="#novidades">Novidades</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+            </ul>
+            <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" class="footer-whats">
+                <i class="fa-brands fa-whatsapp"></i> (11) 99999-9999
+            </a>
+        </div>
+        <p class="footer-copy">© 2026 Sweet Dream — Todos os direitos reservados.</p>
+    </footer>
+
+    <button id="back-to-top" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
